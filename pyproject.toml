@@ -1,0 +1,26 @@
+[project]
+name = "bikestore"
+version = "1.0.0"
+description = "BikeStores SQL Server sample loaded into DuckDB, with the SQL behind the Excel and Tableau dashboards"
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.1", "pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "openpyxl>=3.1"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["bikestore"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
