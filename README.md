@@ -197,3 +197,11 @@ CI runs the same steps on every push.
 ## 📌 Conclusion
 
 This project demonstrates the ability to combine **data engineering, analysis, and visualization** to create a comprehensive BI solution that supports real-world business needs.
+
+---
+
+## Author
+
+**Keval Rakholiya**: designed and built this project end to end, from data preparation and modeling through testing, CI and documentation.
+
+[Portfolio](https://kevalrakholiya.com) · [LinkedIn](https://www.linkedin.com/in/kevalrakholiya/) · [GitHub](https://github.com/kevalrakholiya)
